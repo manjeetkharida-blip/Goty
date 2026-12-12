@@ -1,0 +1,17 @@
+{
+  "name": "mc-bot-railway",
+  "version": "1.0.0",
+  "description": "Autonomous Minecraft survival bot with God Mode detection, junk burning, and live web HUD for Railway",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  }
+}
